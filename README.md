@@ -1,4 +1,4 @@
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,6 +18,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi et.al.|[2612.06255](http://arxiv.org/abs/2612.06255)|null|
+|**2026-12-03**|**SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos**|Yuzheng Liu et.al.|[2612.05911](http://arxiv.org/abs/2612.05911)|null|
+|**2026-12-03**|**UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions**|Weisheng Gong et.al.|[2612.05393](http://arxiv.org/abs/2612.05393)|null|
+|**2026-12-03**|**CoKIO: Command-Conditioned Kinematic-Inertial Odometry with Visual Fusion for Quadruped Robots**|Yang Ren et.al.|[2612.04854](http://arxiv.org/abs/2612.04854)|null|
 |**2026-12-02**|**WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning**|Namtae Kim et.al.|[2612.03881](http://arxiv.org/abs/2612.03881)|null|
 |**2026-12-02**|**GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry**|Yuqing Wang et.al.|[2612.03749](http://arxiv.org/abs/2612.03749)|null|
 |**2026-12-01**|**RACE: Real-Time Adaptive Camera Calibration via Control Theory**|Hemant Kumar et.al.|[2612.02807](http://arxiv.org/abs/2612.02807)|null|
@@ -29,7 +33,7 @@
 |**2026-11-28**|**KV-SLAM: Real-Time SLAM via Flexible KV Caching**|Shuyuan Zhang et.al.|[2612.00050](http://arxiv.org/abs/2612.00050)|null|
 |**2026-11-27**|**Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight**|Yusuf Günel et.al.|[2612.00042](http://arxiv.org/abs/2612.00042)|null|
 |**2026-11-25**|**GeoSCope: Grounded, Stable and Controllable Driving World Models**|Marius Kästingschäfer et.al.|[2611.41463](http://arxiv.org/abs/2611.41463)|null|
-|**2026-12-01**|**FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry**|Haoda Zhu et.al.|[2611.40722](http://arxiv.org/abs/2611.40722)|null|
+|**2026-12-03**|**FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry**|Haoda Zhu et.al.|[2611.40722](http://arxiv.org/abs/2611.40722)|null|
 |**2026-11-28**|**5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview**|Benjamin Kiefer et.al.|[2611.38779](http://arxiv.org/abs/2611.38779)|null|
 |**2026-11-28**|**Double-Bounce Multi-Type Landmarks Batch Radio SLAM via MCMC and Graph-Based Optimization**|Zhibo Duan et.al.|[2611.38662](http://arxiv.org/abs/2611.38662)|null|
 |**2026-11-27**|**SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM**|Yingyu Wang et.al.|[2611.38137](http://arxiv.org/abs/2611.38137)|null|
@@ -665,7 +669,7 @@
 |**2026-02-04**|**EAG3R: Event-Augmented 3D Geometry Estimation for Dynamic and Extreme-Lighting Scenes**|Xiaoshan Wu et.al.|[2512.00771](http://arxiv.org/abs/2512.00771)|null|
 |**2025-12-10**|**PUL-SLAM: Path-Uncertainty Co-Optimization with Lightweight Stagnation Detection for Efficient Robotic Exploration**|Yizhen Yin et.al.|[2511.04180](http://arxiv.org/abs/2511.04180)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## SFM
 
@@ -937,7 +941,6 @@
 |**2025-12-08**|**Sparse Variable Projection in Robotic Perception: Exploiting Separable Structure for Efficient Nonlinear Optimization**|Alan Papalia et.al.|[2512.07969](http://arxiv.org/abs/2512.07969)|null|
 |**2025-12-05**|**The Dynamic Prior: Understanding 3D Structures for Casual Dynamic Videos**|Zhuoyuan Wu et.al.|[2512.05398](http://arxiv.org/abs/2512.05398)|null|
 |**2025-12-05**|**PoolNet: Deep Learning for 2D to 3D Video Process Validation**|Sanchit Kaul et.al.|[2512.05362](http://arxiv.org/abs/2512.05362)|null|
-|**2025-12-03**|**Emergent Outlier View Rejection in Visual Geometry Grounded Transformers**|Jisang Han et.al.|[2512.04012](http://arxiv.org/abs/2512.04012)|null|
 |**2026-03-23**|**UAVLight: A Benchmark for Illumination-Robust 3D Reconstruction in Unmanned Aerial Vehicle (UAV) Scenes**|Kang Du et.al.|[2511.21565](http://arxiv.org/abs/2511.21565)|null|
 |**2026-04-13**|**MetroGS: Efficient and Stable Reconstruction of Geometrically Accurate High-Fidelity Large-Scale Scenes**|Kehua Chen et.al.|[2511.19172](http://arxiv.org/abs/2511.19172)|null|
 |**2026-01-11**|**C3Po: Cross-View Cross-Modality Correspondence by Pointmap Prediction**|Kuan Wei Huang et.al.|[2511.18559](http://arxiv.org/abs/2511.18559)|null|
@@ -952,13 +955,15 @@
 |**2026-02-23**|**MOGS: Monocular Object-guided Gaussian Splatting in Large Scenes**|Shengkai Zhang et.al.|[2509.06685](http://arxiv.org/abs/2509.06685)|null|
 |**2025-12-24**|**PIS3R: Very Large Parallax Image Stitching via Deep 3D Reconstruction**|Muhua Zhu et.al.|[2508.04236](http://arxiv.org/abs/2508.04236)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Visual Localization
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-02**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261](http://arxiv.org/abs/2612.04261)|null|
+|**2026-12-03**|**CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**|Haoren Zheng et.al.|[2612.05662](http://arxiv.org/abs/2612.05662)|null|
+|**2026-12-03**|**Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation**|Eunjin Son et.al.|[2612.04982](http://arxiv.org/abs/2612.04982)|null|
+|**2026-12-03**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261](http://arxiv.org/abs/2612.04261)|null|
 |**2026-12-02**|**Human-centric Content-based Image Retrieval for the Visual Arts**|Nicolas Nadisic et.al.|[2612.03723](http://arxiv.org/abs/2612.03723)|null|
 |**2026-12-02**|**Asymmetric Query and Static Gallery Calibration for Frozen Composed Image Retrieval**|Jiaxuan Li et.al.|[2612.03666](http://arxiv.org/abs/2612.03666)|null|
 |**2026-12-02**|**BrainCARVE: Visual-Semantic Knowledge-Grounded Multimodal Relational Learning for Unpaired Brain Decoding**|Wenjie Cai et.al.|[2612.03320](http://arxiv.org/abs/2612.03320)|null|
@@ -1515,7 +1520,7 @@
 |**2025-12-15**|**Instance-Level Composed Image Retrieval**|Bill Psomas et.al.|[2510.25387](http://arxiv.org/abs/2510.25387)|null|
 |**2025-12-08**|**DualHash: A Stochastic Primal-Dual Algorithm with Theoretical Guarantee for Deep Hashing**|Luxuan Li et.al.|[2510.18218](http://arxiv.org/abs/2510.18218)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Keypoint Detection
 
@@ -1587,7 +1592,6 @@
 |**2026-03-30**|**Off The Grid: Detection of Primitives for Feed-Forward 3D Gaussian Splatting**|Arthur Moreau et.al.|[2512.15508](http://arxiv.org/abs/2512.15508)|null|
 |**2025-12-15**|**JoVA: Unified Multimodal Learning for Joint Video-Audio Generation**|Xiaohu Huang et.al.|[2512.13677](http://arxiv.org/abs/2512.13677)|null|
 |**2025-12-16**|**UnCageNet: Tracking and Pose Estimation of Caged Animal**|Sayak Dutta et.al.|[2512.07712](http://arxiv.org/abs/2512.07712)|null|
-|**2025-12-03**|**A Novel Approach to Tomato Harvesting Using a Hybrid Gripper with Semantic Segmentation and Keypoint Detection**|Shahid Ansari et.al.|[2512.03684](http://arxiv.org/abs/2512.03684)|null|
 |**2026-01-13**|**SemiETPicker: Fast and Label-Efficient Particle Picking for CryoET Tomography Using Semi-Supervised Learning**|Linhan Wang et.al.|[2510.22454](http://arxiv.org/abs/2510.22454)|null|
 |**2026-04-20**|**DeepDetect: Learning All-in-One Dense Keypoints**|Shaharyar Ahmed Khan Tareen et.al.|[2510.17422](http://arxiv.org/abs/2510.17422)|null|
 |**2026-01-28**|**Splat Feature Solver**|Butian Xiong et.al.|[2508.12216](http://arxiv.org/abs/2508.12216)|null|
@@ -1599,12 +1603,13 @@
 |**2026-01-18**|**REF-VLM: Triplet-Based Referring Paradigm for Unified Visual Decoding**|Yan Tai et.al.|[2503.07413](http://arxiv.org/abs/2503.07413)|null|
 |**2026-01-14**|**Autonomous Robotic Bone Micro-Milling System with Automatic Calibration and 3D Surface Fitting**|Enduo Zhao et.al.|[2503.04038](http://arxiv.org/abs/2503.04038)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Image Matching
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](http://arxiv.org/abs/2612.05684)|null|
 |**2026-12-02**|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu et.al.|[2612.03910](http://arxiv.org/abs/2612.03910)|null|
 |**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](http://arxiv.org/abs/2612.01372)|null|
 |**2026-12-01**|**Booster++: Structured Context Learning for Local Descriptor Enhancement**|Wenhao Lin et.al.|[2612.01161](http://arxiv.org/abs/2612.01161)|null|
@@ -1619,7 +1624,7 @@
 |**2026-11-15**|**Mock Observations: Morphological Analysis of Galactic Bars in IllustrisTNG Simulations**|Jun-Yu Gong et.al.|[2611.19884](http://arxiv.org/abs/2611.19884)|null|
 |**2026-11-28**|**OfficeTwin: Realizing 3D Reconstruction of Redundant Scenes through Partial Viewpoint Perception**|Quanyun Wu et.al.|[2611.10241](http://arxiv.org/abs/2611.10241)|null|
 |**2026-11-05**|**Federated training performs as well as centralized for 3D Latent Diffusion for Diagnosis-Conditioned Brain MRI Synthesis**|Abhijith Shaji et.al.|[2611.08771](http://arxiv.org/abs/2611.08771)|null|
-|**2026-11-05**|**USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching**|Thanapong Intharah et.al.|[2611.08352](http://arxiv.org/abs/2611.08352)|null|
+|**2026-12-03**|**USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching**|Thanapong Intharah et.al.|[2611.08352](http://arxiv.org/abs/2611.08352)|null|
 |**2026-11-03**|**Sparse Anchors for Visual Multi-Session Registration in Changing Environments**|Yunus Talha Erzurumlu et.al.|[2611.05084](http://arxiv.org/abs/2611.05084)|null|
 |**2026-11-03**|**Manifold Embedding of Deep Image Features for Image Matching via Neural Adjoint Maps**|Nafie El Amrani et.al.|[2611.05083](http://arxiv.org/abs/2611.05083)|null|
 |**2026-11-01**|**Accurate automated photo-identification of Near Eastern and European fire salamanders**|Maayan Yesharim et.al.|[2611.01601](http://arxiv.org/abs/2611.01601)|null|
@@ -1734,7 +1739,6 @@
 |**2025-12-17**|**The Perceptual Observatory Characterizing Robustness and Grounding in MLLMs**|Tejas Anvekar et.al.|[2512.15949](http://arxiv.org/abs/2512.15949)|null|
 |**2025-12-11**|**Self-Supervised Contrastive Embedding Adaptation for Endoscopic Image Matching**|Alberto Rota et.al.|[2512.10379](http://arxiv.org/abs/2512.10379)|null|
 |**2025-12-14**|**MotionEdit: Benchmarking and Learning Motion-Centric Image Editing**|Yixin Wan et.al.|[2512.10284](http://arxiv.org/abs/2512.10284)|null|
-|**2025-12-03**|**DINO-RotateMatch: A Rotation-Aware Deep Framework for Robust Image Matching in Large-Scale 3D Reconstruction**|Kaichen Zhang et.al.|[2512.03715](http://arxiv.org/abs/2512.03715)|null|
 |**2026-09-28**|**GeoBridge++: Fact-Guided Geo-Semantic Bridging for Unified Cross-View Geo-Localization**|Zixuan Song et.al.|[2512.02697](http://arxiv.org/abs/2512.02697)|null|
 |**2026-09-15**|**Unlocking Zero-shot Potential of Semi-dense Image Matching via Gaussian Splatting**|Juncheng Chen et.al.|[2511.21265](http://arxiv.org/abs/2511.21265)|null|
 |**2025-12-26**|**SPIDER: Spatial Image CorresponDence Estimator for Robust Calibration**|Zhimin Shao et.al.|[2511.17750](http://arxiv.org/abs/2511.17750)|null|
@@ -1750,19 +1754,32 @@
 |**2026-05-02**|**Constructed Realities? Technical and Contextual Anomalies in a High-Profile Image**|Matthias Wjst et.al.|[2507.12237](http://arxiv.org/abs/2507.12237)|null|
 |**2026-02-03**|**What does really matter in image goal navigation?**|Gianluca Monaci et.al.|[2507.01667](http://arxiv.org/abs/2507.01667)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## NeRF
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## 3DGS
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi et.al.|[2612.06255](http://arxiv.org/abs/2612.06255)|null|
+|**2026-12-03**|**KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization**|Wenlei Yang et.al.|[2612.05821](http://arxiv.org/abs/2612.05821)|null|
+|**2026-12-03**|**ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics**|Simon Tibensky et.al.|[2612.05695](http://arxiv.org/abs/2612.05695)|null|
+|**2026-12-03**|**CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**|Haoren Zheng et.al.|[2612.05662](http://arxiv.org/abs/2612.05662)|null|
+|**2026-12-03**|**EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting**|Tanveer Younis et.al.|[2612.05541](http://arxiv.org/abs/2612.05541)|null|
+|**2026-12-03**|**MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting**|The Hiep Nguyen et.al.|[2612.05465](http://arxiv.org/abs/2612.05465)|null|
+|**2026-12-03**|**StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting**|Ye Wu et.al.|[2612.05243](http://arxiv.org/abs/2612.05243)|null|
+|**2026-12-03**|**Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis**|Jialiang Wang et.al.|[2612.04927](http://arxiv.org/abs/2612.04927)|null|
+|**2026-12-03**|**Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation**|Zhaorong Wang et.al.|[2612.04915](http://arxiv.org/abs/2612.04915)|null|
+|**2026-12-03**|**GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos**|Weiqi Zhang et.al.|[2612.04905](http://arxiv.org/abs/2612.04905)|null|
+|**2026-12-03**|**UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains**|Jimin Song et.al.|[2612.04822](http://arxiv.org/abs/2612.04822)|null|
+|**2026-12-02**|**HOD: The Hyperspectral Object Dataset**|Enis Baty et.al.|[2612.04602](http://arxiv.org/abs/2612.04602)|null|
+|**2026-12-02**|**D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos**|Zhengxue Cheng et.al.|[2612.04449](http://arxiv.org/abs/2612.04449)|null|
 |**2026-12-02**|**U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting**|Seungkwon Yang et.al.|[2612.04098](http://arxiv.org/abs/2612.04098)|null|
 |**2026-12-02**|**EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding**|Mengjiao Ma et.al.|[2612.03828](http://arxiv.org/abs/2612.03828)|null|
 |**2026-12-02**|**Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes**|Xuqian Ren et.al.|[2612.03734](http://arxiv.org/abs/2612.03734)|null|
@@ -1793,7 +1810,7 @@
 |**2026-11-30**|**Order Sensitivity in Multiview Diffusion Models for Set-Novel View Synthesis**|Akash Malhotra et.al.|[2612.00484](http://arxiv.org/abs/2612.00484)|null|
 |**2026-11-30**|**TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks**|Leo Segre et.al.|[2612.00210](http://arxiv.org/abs/2612.00210)|null|
 |**2026-11-30**|**FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows**|Guy Levy et.al.|[2611.41893](http://arxiv.org/abs/2611.41893)|null|
-|**2026-12-01**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729](http://arxiv.org/abs/2611.41729)|null|
+|**2026-12-03**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729](http://arxiv.org/abs/2611.41729)|null|
 |**2026-11-30**|**Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times**|Chamuditha Jayanga Galappaththige et.al.|[2611.41353](http://arxiv.org/abs/2611.41353)|null|
 |**2026-11-30**|**MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes**|Jinlei Wang et.al.|[2611.40836](http://arxiv.org/abs/2611.40836)|null|
 |**2026-12-01**|**Short Paper: Rendering the Field, Obeying the Physics: Scene-Aware 3D Gaussian Splatting for Wireless Radiation Fields**|Jingzhou Shen et.al.|[2611.40706](http://arxiv.org/abs/2611.40706)|null|
@@ -3400,7 +3417,7 @@
 |**2025-12-10**|**AGORA: Adversarial Generation Of Real-time Animatable 3D Gaussian Head Avatars**|Ramazan Fazylov et.al.|[2512.06438](http://arxiv.org/abs/2512.06438)|null|
 |**2025-12-06**|**TriaGS: Differentiable Triangulation-Guided Geometric Consistency for 3D Gaussian Splatting**|Quan Tran et.al.|[2512.06269](http://arxiv.org/abs/2512.06269)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
