@@ -18,6 +18,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM**|Luca Crupi et.al.|[2612.30703](http://arxiv.org/abs/2612.30703)|null|
+|**2026-12-17**|**Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation**|Shri Harish Manoharan et.al.|[2612.29779](http://arxiv.org/abs/2612.29779)|null|
 |**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](http://arxiv.org/abs/2612.28885)|null|
 |**2026-12-16**|**SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar**|Jan Steckel et.al.|[2612.26667](http://arxiv.org/abs/2612.26667)|null|
 |**2026-12-16**|**ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration**|Zuoya Liu et.al.|[2612.26277](http://arxiv.org/abs/2612.26277)|null|
@@ -684,6 +686,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**WebSfM: photogrammetry in a browser tab**|Felix Dahle et.al.|[2612.31255](http://arxiv.org/abs/2612.31255)|null|
 |**2026-12-17**|**Training Thermodynamic Language Models for Code by Semantic Mutational Learning**|Sai T. Reddy et.al.|[2612.29391](http://arxiv.org/abs/2612.29391)|null|
 |**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](http://arxiv.org/abs/2612.28885)|null|
 |**2026-12-17**|**IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR**|Bertram Taetz et.al.|[2612.28180](http://arxiv.org/abs/2612.28180)|null|
@@ -716,7 +719,7 @@
 |**2026-12-07**|**MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References**|Michael Baumgartner et.al.|[2611.34932](http://arxiv.org/abs/2611.34932)|null|
 |**2026-11-25**|**End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation**|Simone Nascivera et.al.|[2611.34046](http://arxiv.org/abs/2611.34046)|null|
 |**2026-11-25**|**Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction**|Di Wu et.al.|[2611.33824](http://arxiv.org/abs/2611.33824)|null|
-|**2026-11-24**|**ST-SfM: Spatio-Temporal Structure-from-Motion for Initialising 4D Gaussian Splatting**|Harshit et.al.|[2611.32231](http://arxiv.org/abs/2611.32231)|null|
+|**2026-11-24**|**ST-SfM: Spatio-Temporal Structure-from-Motion for Initialising 4D Gaussian Splatting**| Harshit et.al.|[2611.32231](http://arxiv.org/abs/2611.32231)|null|
 |**2026-11-23**|**InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion**|Simon Weber et.al.|[2611.31516](http://arxiv.org/abs/2611.31516)|null|
 |**2026-11-26**|**Observability limits of nonrigidity screening in structure from motion**|Íñigo Cirauqui-Viloria et.al.|[2611.30769](http://arxiv.org/abs/2611.30769)|null|
 |**2026-11-19**|**SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention**|Aoxiang Fan et.al.|[2611.26493](http://arxiv.org/abs/2611.26493)|null|
@@ -996,7 +999,7 @@
 |**2026-12-15**|**A foundation model of visual brain activity across modalities and species**|Dongyang Li et.al.|[2612.24909](http://arxiv.org/abs/2612.24909)|null|
 |**2026-12-15**|**Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization**|Evania Cheng et.al.|[2612.24630](http://arxiv.org/abs/2612.24630)|null|
 |**2026-12-15**|**Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models**|Fan Xu et.al.|[2612.24609](http://arxiv.org/abs/2612.24609)|null|
-|**2026-12-16**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898](http://arxiv.org/abs/2612.23898)|null|
+|**2026-12-18**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898](http://arxiv.org/abs/2612.23898)|null|
 |**2026-12-14**|**ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces**|Patrick Poirson et.al.|[2612.22649](http://arxiv.org/abs/2612.22649)|null|
 |**2026-12-13**|**Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation**|Snehal Singh Tomar et.al.|[2612.20326](http://arxiv.org/abs/2612.20326)|null|
 |**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](http://arxiv.org/abs/2612.19983)|null|
@@ -1028,7 +1031,7 @@
 |**2026-11-28**|**DescOver: Descriptor Overlap Leaks the Image**|Simona Kocour et.al.|[2611.39084](http://arxiv.org/abs/2611.39084)|null|
 |**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888](http://arxiv.org/abs/2611.37888)|null|
 |**2026-11-27**|**What Should EEG Be Aligned To? Brain-Grounded Visual Targets for EEG-to-Image Retrieval**|Jiahui Chai et.al.|[2611.36960](http://arxiv.org/abs/2611.36960)|null|
-|**2026-11-26**|**VGGT- $μ$ : Lightweight Relative Pose Regression at Scale**|Ludvig Dillén et.al.|[2611.36151](http://arxiv.org/abs/2611.36151)|null|
+|**2026-12-18**|**VGGT- $μ$ : Lightweight Relative Pose Regression at Scale**|Ludvig Dillén et.al.|[2611.36151](http://arxiv.org/abs/2611.36151)|null|
 |**2026-11-26**|**LAPSE: An Egocentric Indoor Benchmark for Continual Visual Place Recognition across Scenes and Illumination**|Guangyu Li et.al.|[2611.35750](http://arxiv.org/abs/2611.35750)|null|
 |**2026-11-26**|**SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty**|Taisei Ando et.al.|[2611.35452](http://arxiv.org/abs/2611.35452)|null|
 |**2026-12-07**|**MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References**|Michael Baumgartner et.al.|[2611.34932](http://arxiv.org/abs/2611.34932)|null|
@@ -1049,13 +1052,13 @@
 |**2026-12-01**|**GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG**|Philippe Forest et.al.|[2611.24206](http://arxiv.org/abs/2611.24206)|null|
 |**2026-11-18**|**Stabilizing Neural-to-Image Retrieval with Frequency-Domain Priors and Adaptive Supervision**|YaoYang Liu et.al.|[2611.24163](http://arxiv.org/abs/2611.24163)|null|
 |**2026-11-18**|**Benchmarking Reasoning Reliability,Prior_Evidence Contrast,and Spectral Discrimination in Remote-Sensing Geological Image Interpretation**|Jun Wang et.al.|[2611.24068](http://arxiv.org/abs/2611.24068)|null|
-|**2026-11-26**|**Sparse Visual Aggregation and Direction-Aware Temporal Encoding for Zero-Shot Neural Visual Decoding**|Neha et.al.|[2611.23991](http://arxiv.org/abs/2611.23991)|null|
+|**2026-11-26**|**Sparse Visual Aggregation and Direction-Aware Temporal Encoding for Zero-Shot Neural Visual Decoding**| Neha et.al.|[2611.23991](http://arxiv.org/abs/2611.23991)|null|
 |**2026-11-17**|**Bits, Not Boxes: Label-Free Layer Selection for Visual Localization in VLMs**|Haisheng Fu et.al.|[2611.23432](http://arxiv.org/abs/2611.23432)|null|
 |**2026-11-17**|**PeriaTrace: Tooth-Level Grounding Diagnosis and Patient-Facing Explanations from Periapical Radiographs**|Zhenhuan Zhou et.al.|[2611.23012](http://arxiv.org/abs/2611.23012)|null|
 |**2026-11-17**|**EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement**|Wenjing Tang et.al.|[2611.22506](http://arxiv.org/abs/2611.22506)|null|
 |**2026-11-17**|**LoCaR: Localized Canvas Retrieval With Frozen Vision-Language Model**|Rahim Hossain et.al.|[2611.22131](http://arxiv.org/abs/2611.22131)|null|
 |**2026-11-16**|**Beyond Appearance: Where Forest Visual Place Recognition Actually Fails**|Blake Matheson et.al.|[2611.21996](http://arxiv.org/abs/2611.21996)|null|
-|**2026-11-16**|**Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs**|Petar Lukovic et.al.|[2611.21163](http://arxiv.org/abs/2611.21163)|null|
+|**2026-12-18**|**Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs**|Petar Lukovic et.al.|[2611.21163](http://arxiv.org/abs/2611.21163)|null|
 |**2026-11-12**|**Few-Shot Cross-Subject Neural--Image Retrieval via Stimulus-Anchored Latent Bias Calibration**|Xizhang Yao et.al.|[2611.16257](http://arxiv.org/abs/2611.16257)|null|
 |**2026-11-24**|**RS-JEPA: Remote Sensing Joint-Embedding Predictive Architecture with Scan-Path Views for Cross-Sensor Image Retrieval**|Tanishq Rachamalla et.al.|[2611.14496](http://arxiv.org/abs/2611.14496)|null|
 |**2026-11-10**|**Satellite Pretraining Is Not One Thing: A Matched-Pair Study of Generic and Earth-Observation Foundation Models for Scene Classification**|Sandarbh Agrawal et.al.|[2611.13849](http://arxiv.org/abs/2611.13849)|null|
@@ -1081,7 +1084,7 @@
 |**2026-10-31**|**LoD-Loc v4: Towards Generalized Aerial Visual Localization via Panoptic LoD 3D Map Registration**|Shuaibang Peng et.al.|[2611.00704](http://arxiv.org/abs/2611.00704)|null|
 |**2026-10-30**|**PGGT-Loc: Primitive-Grounded Geometry Transformer for Feed-Forward Camera Localization**|Hanqiao Ye et.al.|[2610.41833](http://arxiv.org/abs/2610.41833)|null|
 |**2026-11-19**|**Queryable Gaussian View Index: Text Retrieval and Selective Camera Localization**|Tianyu Xiong et.al.|[2610.41373](http://arxiv.org/abs/2610.41373)|null|
-|**2026-10-29**|**Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems**|Nishi Kanta Paul et.al.|[2610.40913](http://arxiv.org/abs/2610.40913)|null|
+|**2026-12-18**|**Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems**|Nishi Kanta Paul et.al.|[2610.40913](http://arxiv.org/abs/2610.40913)|null|
 |**2026-10-29**|**FDSML: Formula-Driven Supervised Metric Learning with Parameter-Aware Triplet Loss**|Hina Otake et.al.|[2610.39423](http://arxiv.org/abs/2610.39423)|null|
 |**2026-11-29**|**What Constitutes Food Similarity? Visual Representations and Retrieval in Indian Cuisine**|Saransh Kumar Gupta et.al.|[2610.37867](http://arxiv.org/abs/2610.37867)|null|
 |**2026-10-27**|**RAVEN: A Unified Active SLAM System for Rapid Autonomous Visual Exploration with Aerial Robots under Localization Uncertainty**|Xinyi Chen et.al.|[2610.37111](http://arxiv.org/abs/2610.37111)|null|
@@ -1639,6 +1642,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding**|Arda Eren Dogru et.al.|[2612.30745](http://arxiv.org/abs/2612.30745)|null|
 |**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093](http://arxiv.org/abs/2612.26093)|null|
 |**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](http://arxiv.org/abs/2612.18375)|null|
 |**2026-12-09**|**Match Ambiguity as a Pre-Render Warning of Panorama Stitching Failure on Retail Shelves**|Jaivardhan Biyani et.al.|[2612.14912](http://arxiv.org/abs/2612.14912)|null|
@@ -1800,6 +1804,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images**|Sunjae Jeong et.al.|[2612.30578](http://arxiv.org/abs/2612.30578)|null|
+|**2026-12-18**|**Higher Order Gaussian Splatting**|Finn M. Sherry et.al.|[2612.30342](http://arxiv.org/abs/2612.30342)|null|
+|**2026-12-18**|**VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting**|Zhang Chen et.al.|[2612.30187](http://arxiv.org/abs/2612.30187)|null|
+|**2026-12-18**|**Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering**|Guoxi Huang et.al.|[2612.30011](http://arxiv.org/abs/2612.30011)|null|
+|**2026-12-17**|**InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training**|Jongyoon Kim et.al.|[2612.29510](http://arxiv.org/abs/2612.29510)|null|
 |**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009](http://arxiv.org/abs/2612.29009)|null|
 |**2026-12-17**|**Graft: Scaling Gaussian Splatting Training through Gradient Factorization**|Sungju Kim et.al.|[2612.28181](http://arxiv.org/abs/2612.28181)|null|
 |**2026-12-17**|**Pantin: Predicting 3D Articulations From Continuous Representations**|Louis Martinez et.al.|[2612.27679](http://arxiv.org/abs/2612.27679)|null|
